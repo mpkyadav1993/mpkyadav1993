@@ -2,7 +2,7 @@
 <!-- PREMIUM EXECUTIVE PROFILE -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:142D49,100:B8975C&height=240&section=header&text=Praveen%20Kumar%20Yadav&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Managing%20Director%20%7C%20Jaahora%20Group&descSize=19&descAlignY=58&animation=fadeIn" alt="Praveen Kumar Yadav"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:142D49,100:B8975C&height=240&section=header&text=Praveen%20Kumar%20Yadav&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Managing%20Director%20%7C%20Jaahora%20Group&descSize=19&descAlignY=58&animation=fadeIn" alt="Mote Praveen Kumar"/>
 </p>
 
 <p align="center">
