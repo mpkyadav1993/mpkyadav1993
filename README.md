@@ -2,7 +2,7 @@
 <!-- PREMIUM EXECUTIVE PROFILE -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:142D49,100:B8975C&height=240&section=header&text=Praveen%20Kumar%20Yadav&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Managing%20Director%20%7C%20Jaahora%20Group&descSize=19&descAlignY=58&animation=fadeIn" alt="Mote Praveen Kumar"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:142D49,100:B8975C&height=240&section=header&text=Mote%20Praveen%20Kumar&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Managing%20Director%20%7C%20Jaahora%20Group&descSize=19&descAlignY=58&animation=fadeIn" alt="Mote Praveen Kumar"/>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://jaahoragroup.com/">
     <img src="https://img.shields.io/badge/JAAHORA_GROUP-Official_Website-14253D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Jaahora Group"/>
   </a>
-  <a href="https://www.linkedin.com/in/praveen-kumar-yadav-658192179/">
+  <a href="https://www.linkedin.com/in/mote-praveen-kumar/">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://www.capgemini.com/">
